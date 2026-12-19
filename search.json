@@ -1,0 +1,20 @@
+---
+layout: none
+---
+[
+{% for post in site.posts %}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
+    "category": {{ post.category | jsonify }},
+    "game_type": {{ post.game_type | jsonify }},
+    "players_min": {{ post.players_min | default: 0 }},
+    "players_max": {{ post.players_max | default: 0 }},
+    "publisher": {{ post.publisher | jsonify }},
+    "designer": {{ post.designer | jsonify }},
+    "author": {{ post.author | jsonify }},
+    "text": {{ post.content | strip_html | truncate: 500 | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]

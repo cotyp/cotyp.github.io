@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<article class="post">
+  <header>
+    <p class="meta">
+      {{ page.category }}{% if page.format %} · {{ page.format }}{% endif %}{% if page.week %} · Week {{ page.week }}{% endif %} · {{ page.date | date: "%b %-d, %Y" }}
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.author %}<p class="meta">by {{ page.author }}</p>{% endif %}
+    <div class="tags">
+      {% for g in page.game_type %}
+        <a class="tag" href="{{ '/search/?game_type=' | append: g | url_encode | relative_url }}">{{ g }}</a>
+      {% endfor %}
+    </div>
+    <dl class="details">
+      {% if page.players_min %}
+        <dt>Players</dt>
+        <dd>{{ page.players_min }}{% if page.players_max and page.players_max != page.players_min %}–{{ page.players_max }}{% endif %}</dd>
+      {% endif %}
+      {% if page.publisher %}<dt>Publisher</dt><dd>{{ page.publisher }}</dd>{% endif %}
+      {% if page.designer %}<dt>Designer</dt><dd>{{ page.designer }}</dd>{% endif %}
+    </dl>
+  </header>
+  {{ content }}
+</article>

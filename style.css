@@ -1,0 +1,27 @@
+:root { --accent: #2b5c8a; --text: #1c1c1c; --muted: #666; --border: #e3e3e3; --soft: #f5f7fa; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: #fff; line-height: 1.6; }
+a { color: var(--accent); }
+main { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.site-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; max-width: 760px; margin: 0 auto; padding: 1rem; border-bottom: 1px solid var(--border); }
+.site-title { font-weight: 600; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+.site-header nav a { margin-left: 1rem; color: var(--accent); text-decoration: none; }
+.site-footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 2rem 1rem; border-top: 1px solid var(--border); }
+.page-title { font-size: 1.8rem; margin: .5rem 0 1rem; }
+.meta { color: var(--muted); font-size: .9rem; margin: .2rem 0; }
+.post-list { list-style: none; padding: 0; margin: 0; }
+.result { padding: 1rem 0; border-bottom: 1px solid var(--border); }
+.result a { font-size: 1.1rem; font-weight: 600; color: var(--text); text-decoration: none; }
+.result a:hover { color: var(--accent); }
+.filters input[type=search] { width: 100%; padding: .7rem .9rem; font-size: 1rem; border: 1px solid #bbb; border-radius: 8px; }
+.filter-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .75rem; margin: .75rem 0; }
+.filter-row label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); gap: .25rem; }
+select, button, .button { font: inherit; padding: .5rem .7rem; border: 1px solid #bbb; border-radius: 8px; background: #fff; color: var(--text); }
+button, .button { cursor: pointer; text-decoration: none; display: inline-block; }
+.post h1 { font-size: 2rem; line-height: 1.2; margin: .3rem 0; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .75rem 0; }
+.tag { background: var(--soft); color: var(--accent); padding: .2rem .6rem; border-radius: 999px; font-size: .85rem; text-decoration: none; border: 1px solid var(--border); }
+.details { display: grid; grid-template-columns: auto 1fr; gap: .2rem .8rem; font-size: .95rem; margin: 1rem 0; }
+.details dt { color: var(--muted); }
+.details dd { margin: 0; }
+.post img { max-width: 100%; height: auto; }
